@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 ngetik kode dan prompt, siapkan kopi untuk menemani.
+# 👋 Hello, My name is Andi Muhammad Aliefrahman; call me Alief..
 
 <br>
 
